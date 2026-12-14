@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenso – Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Expenso, the offline-first money tracker for Android.">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1d1d1f; --muted: #5f6368; --rule: #e3e3e6; --accent: #0b7a5c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121214; --fg: #ececef; --muted: #a0a0a8; --rule: #2a2a2e; --accent: #4fd1a5; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 6px; }
+  .meta { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 1.15rem; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  a { color: var(--accent); }
+  code { font-size: .92em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Expenso Privacy Policy</h1>
+  <p class="meta">Effective 14 December 2026 · App: Expenso (com.govind.expenso) · Developer: Govind S R</p>
+
+  <p>Expenso is an offline-first personal money tracker for Android. This policy explains what data the app
+    handles, where it is kept, and the few cases in which anything leaves your phone. The short version:
+    Expenso has no account system, no server and no analytics, and the developer never receives your data.</p>
+
+  <h2>1. Data the app stores</h2>
+  <p>Everything you enter (transactions, accounts, categories, budgets, bills, subscriptions, notes and app
+    settings) is stored in a database inside the app's private storage on your device. The developer does not
+    collect, receive, sell or share any of it.</p>
+
+  <h2>2. SMS</h2>
+  <p>The current version of Expenso does <strong>not</strong> request SMS permission and does not read your
+    messages. If a future version adds optional SMS-based transaction detection, this policy will be updated
+    before that version is released, and the feature will stay off unless you turn it on.</p>
+
+  <h2>3. No analytics, advertising or tracking</h2>
+  <p>Expenso contains no analytics SDK, no crash-reporting service, no advertising SDK and does not access your
+    advertising ID. It does not track you across apps or websites.</p>
+
+  <h2>4. Network access</h2>
+  <p>The only feature that uses the internet is the Currency Converter. When you open it, the app downloads a
+    public table of daily exchange rates from the open-source
+    <a href="https://github.com/fawazahmed0/exchange-api">fawazahmed0/exchange-api</a> feed, served through
+    public content-delivery networks (jsDelivr / Cloudflare Pages), and caches it on your device. The request
+    contains no account, identifier or financial data. As with any web request, those networks can see your
+    device's IP address under their own privacy policies. If you never open the Converter, Expenso does not
+    connect to the internet.</p>
+
+  <h2>5. Android backup</h2>
+  <p>If backup is turned on in your phone's settings, Android's built-in backup service may include Expenso's
+    database and settings in your device backup, stored in your own Google account and managed by Google under
+    the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The developer has no access to
+    these backups. You can turn this off at any time in your phone's backup settings.</p>
+
+  <h2>6. Files you choose to share</h2>
+  <p>Backup files, CSV exports and PDF reports are created only when you ask for them. When you share one,
+    it is handed to the app you pick from Android's share sheet; what that app does next is governed by its
+    own policy. Backup files can be protected with a password you choose.</p>
+
+  <h2>7. Device features</h2>
+  <ul>
+    <li><strong>App lock / biometrics:</strong> Expenso uses Android's system biometric and screen-lock prompt.
+      Your fingerprint or face data is handled entirely by Android and is never accessible to the app.</li>
+    <li><strong>Notifications:</strong> bill reminders and alerts are scheduled locally on your device.</li>
+    <li><strong>Home-screen widgets:</strong> widgets display data from the on-device database only.</li>
+  </ul>
+
+  <h2>8. Data retention and deletion</h2>
+  <p>Your data stays on your device until you delete it. <em>Settings → Delete All Data</em> erases the
+    database, and uninstalling the app removes it as well. Because the developer never receives your data,
+    there is nothing held elsewhere to delete.</p>
+
+  <h2>9. Children</h2>
+  <p>Expenso is a general personal-finance app and is not directed at children under 13.</p>
+
+  <h2>10. Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new effective date.</p>
+
+  <h2>11. Contact</h2>
+  <p>Questions about this policy: <a href="mailto:letter2govind@gmail.com">letter2govind@gmail.com</a></p>
+</main>
+</body>
+</html>
